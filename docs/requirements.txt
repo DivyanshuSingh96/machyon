@@ -1,6 +1,6 @@
 # Documentation toolchain, pinned so the site builds the same everywhere. Install with:
 #   pip install -e ".[dev]" -r docs/requirements.txt
-zensical==0.1.7
+zensical==0.1.8
 mkdocstrings==1.0.8
-mkdocstrings-python==2.0.11
-griffelib==2.4.1
+mkdocstrings-python==2.0.12
+griffelib==2.5.0
